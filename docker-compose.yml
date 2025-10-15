@@ -1,0 +1,7 @@
+version: "3.8"
+sevices:
+web:
+build: .
+container_name: _____
+ports: "8000:8000"
+
